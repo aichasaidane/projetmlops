@@ -6,4 +6,4 @@ df = pd.read_csv('data.csv')
 # Affichage des 5 premières lignes
 print(df.head())
 
-print("Exploration des données terminée.")
+print("Analyse exploratoire depuis la branche experiment-eda.")
