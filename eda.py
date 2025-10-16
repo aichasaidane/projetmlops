@@ -1,1 +1,9 @@
-import pandas as pd\ndf = pd.read_csv('data.csv')\nprint(df.head())
+import pandas as pd
+
+# Lecture du fichier CSV
+df = pd.read_csv('data.csv')
+
+# Affiche les premières lignes du dataset
+print(df.head())
+
+print("Analyse exploratoire depuis la branche main.")
